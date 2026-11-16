@@ -501,9 +501,6 @@ body { overflow-x: hidden; background-attachment: fixed; }
 .btn { position:relative; overflow:hidden; }
 .btn::after { content:""; position:absolute; top:-60%; left:-80%; width:45%; height:220%; transform:rotate(25deg); background:rgba(255,255,255,.22); transition:left .45s ease; }
 .btn:hover::after { left:140%; }
-.game-marquee { overflow:hidden; padding:14px 0; background:#101943; border-top:1px solid rgba(77,141,255,.35); border-bottom:1px solid rgba(77,141,255,.35); }
-.marquee-track { display:flex; justify-content:space-around; gap:52px; width:max-content; min-width:200%; animation:marquee-scroll 28s linear infinite; }
-.marquee-track span { color:#AEB8E6; font-family:"Press Start 2P",monospace; font-size:9px; white-space:nowrap; }
 #services,#menu,#visit,#reservation { scroll-margin-top:100px; }
 #services,#menu,#visit { padding-top:88px; padding-bottom:88px; }
 .section-kicker { margin-bottom:12px; }
@@ -535,7 +532,6 @@ body { overflow-x: hidden; background-attachment: fixed; }
 .visit .tagline { text-shadow:0 0 24px rgba(43,107,255,.3); }
 footer h4 { display:flex; align-items:center; gap:10px; }
 footer h4::before { content:""; width:7px; height:18px; background:#2B6BFF; box-shadow:0 0 10px rgba(43,107,255,.7); }
-@keyframes marquee-scroll { to { transform:translateX(-50%); } }
 @keyframes screen-float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-9px); } }
 @keyframes hero-pulse { from { opacity:.55; } to { opacity:1; } }
 @keyframes live-blink { 0%,100% { opacity:1; } 50% { opacity:.35; } }
@@ -546,7 +542,6 @@ footer h4::before { content:""; width:7px; height:18px; background:#2B6BFF; box-
  .hero { min-height:auto; gap:44px; }
  .hero::before { inset:0 -4vw; }
  .screen { max-width:520px; width:100%; margin:0 auto; }
- .marquee-track { gap:28px; }
  .menu-group { padding:16px; }
 }
 @media(max-width:520px) {
