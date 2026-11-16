@@ -60,15 +60,30 @@ section.alt {
 }
 
 .logo {
-    max-width: 50px;
-    max-height: 50px;
-    margin-left: 25px;
-    border-radius: 100%;
-}.logo img{
     display: block;
-    width: 99%;
-    height:99%;
-    border-radius: inherit;object-fit: cover;
+    width: 64px;
+    height: 64px;
+    flex: 0 0 64px;
+    margin-left: 25px;
+    padding: 3px;
+    border: 3px solid #2B6BFF;
+    border-radius: 50%;
+    background: #FFC928;
+    box-shadow: 4px 4px 0 #FF3D57, 0 0 18px rgba(43, 107, 255, .35);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: contain;
+}
+
+.logo:hover {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 6px 6px 0 #FF3D57, 0 0 24px rgba(43, 107, 255, .55);
 }
 
 .top ul {
