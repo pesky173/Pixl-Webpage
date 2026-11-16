@@ -65,12 +65,12 @@ section.alt {
     height: 64px;
     flex: 0 0 64px;
     margin-left: 25px;
-    padding: 3px;
-    border: 3px solid #2B6BFF;
+    padding: 2px;
+    border: 2px solid rgba(77, 141, 255, .7);
     border-radius: 50%;
-    background: #FFC928;
-    box-shadow: 4px 4px 0 #FF3D57, 0 0 18px rgba(43, 107, 255, .35);
-    transition: transform .2s ease, box-shadow .2s ease;
+    background: #0A0E2A;
+    box-shadow: 0 0 10px rgba(43, 107, 255, .12);
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
 }
 
 .logo img {
@@ -82,8 +82,9 @@ section.alt {
 }
 
 .logo:hover {
-    transform: translateY(-3px) scale(1.04);
-    box-shadow: 6px 6px 0 #FF3D57, 0 0 24px rgba(43, 107, 255, .55);
+    transform: translateY(-2px) scale(1.04);
+    border-color: #4D8DFF;
+    box-shadow: 0 0 10px rgba(77, 141, 255, .55), 0 0 22px rgba(43, 107, 255, .35);
 }
 
 .top ul {
