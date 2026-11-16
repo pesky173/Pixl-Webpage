@@ -9,6 +9,10 @@ html {
 body {
     margin: 0;
     background: #0A0E2A;
+    background-image:
+    linear-gradient(rgba(43, 107, 255, .07) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(43, 107, 255, .07) 2px, transparent 2px);
+background-size: 45px 45px;
     color: #F3F5FF;
     font-family: "Space Grotesk", sans-serif;
     font-size: 16px;
