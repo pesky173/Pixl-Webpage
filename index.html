@@ -6,6 +6,7 @@
 <title>PIXL Gaming Café | Wireframe</title>
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
@@ -27,6 +28,7 @@
 
 <div class="hero wrap" id="top">
   <div class="hero_details">
+    <span class="eyebrow"><span class="live-dot"></span> PLAYER 01 // PIXL ARENA</span>
     <h1>Play hard. Game on. Sip slow.</h1>
     <p class="lead">A gaming café built for great games, good food, and memorable hangouts. Enjoy consoles, a driving sim, pool, board games, and more.</p>
     <div class="buttons">
@@ -35,44 +37,47 @@
     </div>
   </div>
   <div class="screen">
+    <div class="screen-top"><span><i class="fa-solid fa-gamepad"></i> PIXL SYSTEM</span><span class="screen-live"><span class="live-dot"></span> ONLINE</span></div>
     <div class="ph"><img src="assets\Pixl-logo.jpg" alt="Logo"></div>
-    <p class="status">Player 1 ready</p>
+    <div class="screen-progress"><span>PLAYER 01</span><span>READY TO PLAY</span></div>
+    <p class="status">PRESS START</p>
     <p class="hero-tags">Xbox · PlayStation · Driving sim · Pool · Board games</p>
   </div>
 </div>
 
-<section id="services" class="alt">
+<section id="services" class="alt reveal-section">
   <div class="wrap">
+    <span class="section-kicker">CHOOSE YOUR PLAYER MODE</span>
     <h2 class="sec-title">All services</h2>
     <p class="lead">Grab a controller, a wheel, or a cue. Walk in alone or bring the squad.</p>
     <div class="svc-list">
       <article class="svc">
-        <div class="ph">Image</div>
+        <div class="service-visual"><span class="visual-mode">CO-OP MODE</span><i class="fa-solid fa-gamepad"></i><span class="visual-corner">PIXL // 01</span></div>
         <div class="svc-body"><h3>Xbox</h3><p>Squad up on the latest Xbox titles. Grab a controller and jump in.</p>
         <ul><li>Co-op and versus sessions</li><li>Great for groups and barkada nights</li><li>Ask staff about the current game lineup</li></ul></div>
       </article>
       <article class="svc bright">
-        <div class="ph">Image</div>
+        <div class="service-visual"><span class="visual-mode">CONSOLE MODE</span><i class="fa-solid fa-gamepad"></i><span class="visual-corner">PIXL // 02</span></div>
         <div class="svc-body"><h3>PlayStation</h3><p>Pick a title, press start, and play. Go solo or challenge your friends.</p>
         <ul><li>Solo and multiplayer play</li><li>Good for a quick match or a long session</li><li>Ask staff about the current game lineup</li></ul></div>
       </article>
       <article class="svc red">
-        <div class="ph">Image</div>
+        <div class="service-visual"><span class="visual-mode">RACE MODE</span><i class="fa-solid fa-car-side"></i><span class="visual-corner">PIXL // 03</span></div>
         <div class="svc-body"><h3>Driving sim</h3><p>Race with a full wheel and pedals for a more realistic drive.</p>
         <ul><li>Full wheel and pedal setup</li><li>Beginner-friendly to experienced drivers</li><li>Great for a friendly race with friends</li></ul></div>
       </article>
       <article class="svc yellow">
-        <div class="ph">Image</div>
+        <div class="service-visual"><span class="visual-mode">CHALLENGE MODE</span><i class="fa-solid fa-circle-dot"></i><span class="visual-corner">PIXL // 04</span></div>
         <div class="svc-body"><h3>Pool</h3><p>Rack up a quick game or stay for a longer match with friends.</p>
         <ul><li>Quick games or longer matches</li><li>Good for groups and friendly rivalries</li><li>Pair it with a drink from the café</li></ul></div>
       </article>
       <article class="svc yellow">
-        <div class="ph">Image</div>
+        <div class="service-visual"><span class="visual-mode">PARTY MODE</span><i class="fa-solid fa-chess-board"></i><span class="visual-corner">PIXL // 05</span></div>
         <div class="svc-body"><h3>Board games</h3><p>Choose from a shelf of classic and newer board games.</p>
         <ul><li>Classic and newer board games</li><li>Good for small groups and friends</li><li>Ask staff for a game suggestion</li></ul></div>
       </article>
       <article class="svc red">
-        <div class="ph">Image</div>
+        <div class="service-visual"><span class="visual-mode">BOOK A TABLE</span><i class="fa-solid fa-calendar-check"></i><span class="visual-corner">PIXL // 06</span></div>
         <div class="svc-body"><h3>Table Reservations</h3><p>Planning to dine with friends or family? Reserve your table ahead of time and make your next Pixl visit even easier.</p>
         <ul><li>Easy table reservations</li><li>Perfect for friends and family</li><li>Secure your spot ahead of time</li></ul></div>
       </article>
@@ -80,6 +85,7 @@
   </div>
 </section>
 
+<div class="game-marquee" aria-label="Pixl gaming cafe activities"><div class="marquee-track"><span>🎮 GAME ON</span><span>⚡ POWER UP</span><span>🏆 PLAY TOGETHER</span><span>☕ SIP SLOW</span><span>🎮 GAME ON</span><span>⚡ POWER UP</span><span>🏆 PLAY TOGETHER</span><span>☕ SIP SLOW</span></div></div>
 <div class="band" id="reservation">
   <div class="wrap band-inner">
     <div>
@@ -94,8 +100,9 @@
   </div>
 </div>
 
-<section id="menu">
+<section id="menu" class="reveal-section">
   <div class="wrap">
+    <span class="section-kicker">POWER UP YOUR SESSION</span>
     <h2 class="sec-title">The menu</h2>
     <p class="lead">Fuel your game with meals, sikwate, add-ons, and chill treats.</p>
 
@@ -144,9 +151,10 @@
   </div>
 </section>
 
-<section id="visit" class="alt">
+<section id="visit" class="alt reveal-section">
   <div class="wrap visit">
     <div>
+      <span class="section-kicker">YOUR NEXT CHECKPOINT</span>
       <h2 class="sec-title">Come in and play</h2>
       <p class="lead">Chill, snack, and game with us.</p>
       <dl>
@@ -198,5 +206,19 @@
   </div>
 </footer>
 
+<script>
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("is-visible");
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll(".reveal-section, .svc, .menu-group, .visit").forEach((element) => {
+  element.classList.add("reveal-item");
+  revealObserver.observe(element);
+});
+</script>
 </body>
 </html>
