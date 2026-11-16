@@ -555,3 +555,28 @@ footer h4::before { content:""; width:7px; height:18px; background:#2B6BFF; box-
 @media(prefers-reduced-motion:reduce) {
  *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; }
 }
+
+/* SERVICE MODALS — CSS only */
+.svc-card-link { display:block; color:inherit; text-decoration:none; }
+.svc-card-link .svc { height:100%; }
+.svc-body { display:flex; flex-direction:column; align-items:flex-start; gap:10px; }
+.svc-body h3 { margin:0; }
+.svc-hint { display:inline-flex; align-items:center; gap:8px; color:#4D8DFF; font-family:"Press Start 2P",monospace; font-size:8px; letter-spacing:.3px; }
+.svc-card-link:hover .svc-hint { color:#FFC928; }
+.svc-card-link:focus-visible { outline:2px solid #FFC928; outline-offset:5px; }
+.service-modal { display:none; position:fixed; inset:0; z-index:20; align-items:center; justify-content:center; padding:20px; }
+.service-modal:target { display:flex; }
+.modal-backdrop { position:absolute; inset:0; background:rgba(3,6,22,.84); backdrop-filter:blur(7px); }
+.modal-card { position:relative; z-index:1; width:min(480px,100%); max-height:85vh; overflow-y:auto; padding:34px; background:#131A44; border:2px solid #4D8DFF; border-top:6px solid #FFC928; box-shadow:0 0 0 5px rgba(10,14,42,.8),0 18px 55px rgba(0,0,0,.5); animation:modal-pop .22s ease-out; }
+.modal-close { position:absolute; top:12px; right:16px; color:#AEB8E6; text-decoration:none; font-size:30px; line-height:1; }
+.modal-close:hover { color:#FFC928; }
+.modal-kicker { color:#4D8DFF; font-family:"Press Start 2P",monospace; font-size:8px; }
+.modal-icon { display:grid; place-items:center; width:68px; height:68px; margin:24px 0 18px; color:#FFC928; background:#0D1438; border:1px solid rgba(77,141,255,.5); font-size:30px; }
+.modal-card h3 { margin:0 0 14px; color:#FFC928; font-size:26px; }
+.modal-card p { color:#AEB8E6; margin:0 0 18px; }
+.modal-card ul { margin:0 0 26px; padding-left:20px; }
+.modal-card li { margin:8px 0; }
+.modal-done { display:inline-block; padding:11px 18px; color:#0A0E2A; background:#FFC928; border:2px solid #0A0E2A; box-shadow:4px 4px 0 #FF3D57; font-family:"Bungee",sans-serif; font-size:12px; text-decoration:none; }
+.modal-done:hover { transform:translateY(-2px); }
+@keyframes modal-pop { from { opacity:0; transform:translateY(12px) scale(.97); } to { opacity:1; transform:translateY(0) scale(1); } }
+@media(max-width:520px) { .modal-card { padding:26px 22px; } .modal-card h3 { font-size:21px; } }
