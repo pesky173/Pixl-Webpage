@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><g fill="none" stroke="#FFC928" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M27 39c-10 2-16 10-19 23L5 80c-2 10 8 17 17 9l19-17h46l19 17c9 8 19 1 17-9l-4-18c-3-13-9-21-19-23-11-3-20-5-36-5s-26 2-37 5Z"/><path d="M33 52v22m-11-11h22"/></g><g fill="#FFC928"><circle cx="91" cy="52" r="5"/><circle cx="103" cy="65" r="5"/><circle cx="79" cy="65" r="5"/><circle cx="91" cy="78" r="5"/></g><path d="M58 47v29" stroke="#FFC928" stroke-width="3" opacity=".8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<g fill="none" stroke="#FFC928" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M27 37c-10 2-16 10-19 24L5 82c-2 11 8 18 18 10l19-17h44l19 17c10 8 20 1 18-10l-3-21c-3-14-9-22-19-24-11-3-21-5-37-5s-26 2-37 5Z"/>
+<path d="M33 51v24M21 63h24"/>
+<circle cx="91" cy="54" r="5"/><path d="m105 60 6 6-6 6-6-6Z"/><path d="m79 60 6 6-6 6-6-6Z"/><path d="m92 73 6 6-6 6-6-6Z"/>
+<circle cx="52" cy="88" r="8"/><circle cx="72" cy="88" r="8"/>
+</g>
+</svg>
