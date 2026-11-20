@@ -697,13 +697,12 @@ body {
     position: relative;
     overflow: hidden;
     border-radius: 4px;
-    transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+    transition: transform .2s ease, border-color .2s ease;
 }
 
 .svc:hover {
-    transform: translateY(-9px);
-    border-color: rgba(77, 141, 255, .9);
-    box-shadow: 0 14px 34px rgba(0, 0, 0, .28), 0 0 22px rgba(43, 107, 255, .16);
+    transform: translateY(-3px);
+    border-color: rgba(255, 201, 40, .65);
 }
 
 .service-visual {
@@ -712,41 +711,27 @@ body {
     display: grid;
     place-items: center;
     overflow: hidden;
-    background: radial-gradient(circle, rgba(43, 107, 255, .25), transparent 55%), repeating-linear-gradient(0deg, transparent 0 27px, rgba(77, 141, 255, .07) 28px), repeating-linear-gradient(90deg, transparent 0 27px, rgba(77, 141, 255, .07) 28px), #0D1438;
-    border-bottom: 2px solid rgba(77, 141, 255, .35);
+    background: #0D1438;
+    border-bottom: 1px solid rgba(77, 141, 255, .22);
 }
 
 .service-visual::before,
 .service-visual::after {
-    content: "";
-    position: absolute;
-    width: 150px;
-    height: 150px;
-    border: 1px solid rgba(77, 141, 255, .2);
-    transform: rotate(45deg);
-    transition: transform .45s ease;
+    content: none;
 }
 
-.service-visual::after {
-    width: 105px;
-    height: 105px;
-}
-
-.svc:hover .service-visual::before {
-    transform: rotate(135deg) scale(1.12);
-}
-
-.service-visual>i {
+.service-icon {
     position: relative;
     z-index: 1;
-    font-size: 48px;
-    color: #FFC928;
-    filter: drop-shadow(0 0 12px rgba(255, 201, 40, .35));
-    transition: transform .35s ease;
+    display: block;
+    width: 88px;
+    height: 88px;
+    object-fit: contain;
 }
 
-.svc:hover .service-visual>i {
-    transform: scale(1.18) translateY(-3px);
+.modal-icon .service-icon {
+    width: 48px;
+    height: 48px;
 }
 
 .visual-mode,
@@ -778,7 +763,7 @@ body {
 }
 
 .svc:hover h3 {
-    color: #FFC928;
+    color: #F3F5FF;
 }
 
 .menu-group {
