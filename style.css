@@ -123,10 +123,14 @@ section.alt {
 }
 
 /* Hero */
+.hero.wrap {
+    width: min(1400px, 92%);
+}
+
 .hero {
     display: grid;
     grid-template-columns: 1.1fr 1fr;
-    gap: clamp(60px, 10vw, 140px);
+    gap: clamp(48px, 6vw, 96px);
     align-items: center;
     min-height: 100vh;
     padding: 48px 0;
