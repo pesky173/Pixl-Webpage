@@ -68,7 +68,6 @@ section.alt {
     width: 64px;
     height: 64px;
     flex: 0 0 64px;
-    margin-left: 25px;
     padding: 2px;
     border: 2px solid rgba(77, 141, 255, .7);
     border-radius: 50%;
