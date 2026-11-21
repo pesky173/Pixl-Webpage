@@ -59,15 +59,15 @@ section.alt {
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 16px;
-    padding: 14px 0;
+    gap: 24px;
+    padding: 10px 0;
 }
 
 .logo {
     display: block;
-    width: 64px;
-    height: 64px;
-    flex: 0 0 64px;
+    width: 54px;
+    height: 54px;
+    flex: 0 0 54px;
     padding: 2px;
     border: 2px solid rgba(77, 141, 255, .7);
     border-radius: 50%;
@@ -90,9 +90,15 @@ section.alt {
     box-shadow: 0 0 10px rgba(77, 141, 255, .55), 0 0 22px rgba(43, 107, 255, .35);
 }
 
+.top nav {
+    flex: 1;
+    min-width: 0;
+}
+
 .top ul {
     display: flex;
-    gap: 20px;
+    justify-content: space-evenly;
+    gap: clamp(18px, 3vw, 48px);
     list-style: none;
     margin: 0;
     padding: 0;
