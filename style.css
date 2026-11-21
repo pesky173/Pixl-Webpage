@@ -55,6 +55,7 @@ section.alt {
 }
 
 .top .wrap {
+    width: min(1400px, 92%);
     display: flex;
     align-items: center;
     justify-content: space-between;
