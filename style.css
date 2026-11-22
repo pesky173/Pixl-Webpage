@@ -96,7 +96,7 @@ section.alt {
     transition: box-shadow .2s ease, border-color .2s ease;
 }
 
-.top .logo span {
+.top .logo {
     font-family: "Press Start 2P", monospace;
     font-size: 16px;
     line-height: 1.4;
@@ -113,7 +113,7 @@ section.alt {
     box-shadow: 0 0 10px rgba(77, 141, 255, .55), 0 0 22px rgba(43, 107, 255, .35);
 }
 
-.logo:hover span {
+.top .logo:hover {
     color: #F3F5FF;
 }
 
@@ -1003,7 +1003,7 @@ footer h4::before {
         flex-basis: 46px;
     }
 
-    .top .logo span {
+    .top .logo {
         font-size: 12px;
     }
 
