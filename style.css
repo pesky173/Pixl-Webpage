@@ -100,8 +100,8 @@ section.alt {
     font-family: "Press Start 2P", monospace;
     font-size: 16px;
     line-height: 1.4;
-    letter-spacing: 1px;
-    color: #FFC928;
+    letter-spacing: 0.5px;
+    color: #F3F5FF;
 }
 
 .logo:hover {
@@ -114,7 +114,7 @@ section.alt {
 }
 
 .top .logo:hover {
-    color: #F3F5FF;
+    color: #FFC928;
 }
 
 .top nav {
@@ -135,8 +135,10 @@ section.alt {
 .top a {
     text-decoration: none;
     padding: 4px 0;
-    font-family: monospace;
-    font-size: 20px;
+    font-family: "Press Start 2P", monospace;
+    font-size: 13px;
+    line-height: 1;
+    letter-spacing: 0.5px;
 }
 
 .top a:hover {
@@ -165,7 +167,6 @@ section.alt {
     gap: clamp(48px, 6vw, 96px);
     align-items: center;
     min-height: 100vh;
-    padding: 48px 0;
 }
 
 
@@ -529,7 +530,7 @@ body {
 
 .top nav a {
     position: relative;
-    font-weight: 700;
+    font-weight: 400;
     transition: color .2s ease;
 }
 
@@ -681,30 +682,6 @@ body {
 
 .btn:hover::after {
     left: 140%;
-}
-
-.game-marquee {
-    overflow: hidden;
-    padding: 14px 0;
-    background: #101943;
-    border-top: 1px solid rgba(77, 141, 255, .35);
-    border-bottom: 1px solid rgba(77, 141, 255, .35);
-}
-
-.marquee-track {
-    display: flex;
-    justify-content: space-around;
-    gap: 52px;
-    width: max-content;
-    min-width: 200%;
-    animation: marquee-scroll 28s linear infinite;
-}
-
-.marquee-track span {
-    color: #AEB8E6;
-    font-family: "Press Start 2P", monospace;
-    font-size: 9px;
-    white-space: nowrap;
 }
 
 #services,
