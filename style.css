@@ -65,6 +65,24 @@ section.alt {
 }
 
 .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    width: auto;
+    height: auto;
+    flex: 0 0 auto;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: #FFC928;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: transform .2s ease;
+}
+
+.logo img {
     display: block;
     width: 54px;
     height: 54px;
@@ -74,22 +92,29 @@ section.alt {
     border-radius: 50%;
     background: #0A0E2A;
     box-shadow: 0 0 10px rgba(43, 107, 255, .12);
-    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
-}
-
-.logo img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
     object-fit: contain;
+    transition: box-shadow .2s ease, border-color .2s ease;
 }
 
+.logo span {
+    font-family: "Press Start 2P", monospace;
+    font-size: 16px;
+    line-height: 1.4;
+    letter-spacing: 1px;
+    color: #FFC928;
+}
 
 .logo:hover {
-    transform: translateY(-2px) scale(1.04);
+    transform: translateY(-2px);
+}
+
+.logo:hover img {
     border-color: #4D8DFF;
     box-shadow: 0 0 10px rgba(77, 141, 255, .55), 0 0 22px rgba(43, 107, 255, .35);
+}
+
+.logo:hover span {
+    color: #F3F5FF;
 }
 
 .top nav {
@@ -967,6 +992,20 @@ footer h4::before {
 }
 
 @media(max-width:520px) {
+
+    .logo {
+        gap: 10px;
+    }
+
+    .logo img {
+        width: 46px;
+        height: 46px;
+        flex-basis: 46px;
+    }
+
+    .logo span {
+        font-size: 12px;
+    }
 
     .eyebrow,
     .section-kicker {
