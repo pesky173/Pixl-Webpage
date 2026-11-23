@@ -1663,6 +1663,17 @@ footer a:hover {
 
 /* MOBILE */
 @media (max-width: 520px) {
+    .hero {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .hero_details,
+    .screen {
+        width: 100%;
+    }
+
     .top .wrap {
         gap: 12px;
     }
