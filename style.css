@@ -415,6 +415,27 @@ footer a {
     text-decoration: none;
 }
 
+footer .foot-grid > div:nth-child(2) a {
+    position: relative;
+    display: inline-block;
+}
+
+footer .foot-grid > div:nth-child(2) a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    background: #FFC928;
+    transition: width .25s ease;
+}
+
+footer .foot-grid > div:nth-child(2) a:hover::after,
+footer .foot-grid > div:nth-child(2) a:focus-visible::after {
+    width: 100%;
+}
+
 .foot-bottom {
     border-top: 1px dashed rgba(77, 141, 255, .35);
     margin-top: 32px;
