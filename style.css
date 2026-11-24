@@ -1213,9 +1213,11 @@ footer h4::before {
 .category-photo {
     position: absolute;
     z-index: 1;
-    width: 168px;
-    height: 145px;
+    width: 78%;
+    max-width: 300px;
+    height: 190px;
     object-fit: contain;
+    transform: rotate(-5deg);
     filter: drop-shadow(5px 6px 0 rgba(3, 6, 22, .35));
     pointer-events: none;
 }
@@ -1227,10 +1229,12 @@ footer h4::before {
 }
 
 .category-photo--treats {
-    top: 42px;
-    right: 24px;
-    width: 158px;
-    height: 136px;
+    top: 34px;
+    right: 12px;
+    width: 74%;
+    max-width: 280px;
+    height: 180px;
+    transform: rotate(5deg);
 }
 
 .category-intro--treats .category-symbol {
@@ -1836,8 +1840,9 @@ footer a:hover {
     }
 
     .category-photo {
-        width: 138px;
-        height: 118px;
+        width: 76%;
+        max-width: 250px;
+        height: 155px;
     }
 
     .category-photo--meals,
@@ -1847,10 +1852,10 @@ footer a:hover {
     }
 
     .category-photo--treats {
-        top: 38px;
-        right: 18px;
-        width: 128px;
-        height: 110px;
+        top: 34px;
+        right: 10px;
+        width: 72%;
+        height: 145px;
     }
 
     .category-stamp {
