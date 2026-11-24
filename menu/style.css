@@ -24,6 +24,10 @@ body {
     margin: 0 auto;
 }
 
+a {
+    color: inherit;
+}
+
 .top {
     position: sticky;
     top: 0;
@@ -49,6 +53,37 @@ body {
     letter-spacing: 0.5px;
     color: #F3F5FF;
 }
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    width: auto;
+    height: auto;
+    flex: 0 0 auto;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: #FFC928;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: transform .2s ease;
+}
+.logo img {
+    display: block;
+    width: 54px;
+    height: 54px;
+    flex: 0 0 54px;
+    padding: 2px;
+    border: 2px solid rgba(77, 141, 255, .7);
+    border-radius: 50%;
+    background: #0A0E2A;
+    box-shadow: 0 0 10px rgba(43, 107, 255, .12);
+    object-fit: contain;
+    transition: box-shadow .2s ease, border-color .2s ease;
+}
+
 
 .top nav {
     flex: 0 0 auto;

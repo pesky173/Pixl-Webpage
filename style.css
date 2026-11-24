@@ -146,6 +146,17 @@ section.alt {
     flex-wrap: wrap;
 }
 
+.btn {
+    display: inline-block;
+    font-family: "Bungee", sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 14px 22px;
+    border: 3px solid #0A0E2A;
+    box-shadow: 4px 4px 0 #FF3D57;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
 .btn-y {
     background: #FFC928;
     color: #0A0E2A;
@@ -292,6 +303,17 @@ section.alt {
     border-bottom: 0;
 }
 
+.to-menu-button a{
+    text-decoration: none;
+    color: #0A0E2A;
+    padding: 14px 22px;
+    border: 3px solid #0A0E2A;
+    background-color:#FFC928;
+    box-shadow: 4px 4px 0 #FF3D57;
+    width: 200px;
+    font-family: "Bungee", sans-serif;
+    font-size: 16px;
+}
 .menu-group {
     margin-bottom: 40px;
 }
@@ -306,6 +328,14 @@ section.alt {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 16px;
+}
+
+.separator img{
+    width: 75%;
+    height: 120px;
+    object-fit: fill;
+    margin: 0 auto;
+    display: block;
 }
 
 .item {
@@ -1330,16 +1360,6 @@ footer h4::before {
     color: #FFC928;
 }
 
-.btn {
-    display: inline-block;
-    font-family: "Bungee", sans-serif;
-    font-size: 16px;
-    text-decoration: none;
-    padding: 14px 22px;
-    border: 3px solid #0A0E2A;
-    box-shadow: 4px 4px 0 #FF3D57;
-    transition: transform .15s ease, box-shadow .15s ease;
-}
 
 .btn:hover {
     transform: translate(-2px, -2px);
