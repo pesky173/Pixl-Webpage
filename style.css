@@ -1215,7 +1215,7 @@ footer h4::before {
     z-index: 1;
     width: 78%;
     max-width: 300px;
-    height: 250px;
+    height: 200px;
     object-fit: contain;
     transform: scale(1.28) rotate(-5deg);
     transform-origin: bottom left;
@@ -1223,10 +1223,25 @@ footer h4::before {
     pointer-events: none;
 }
 
-.category-photo--meals,
-.category-photo--sikwate {
-    left: -25px;
-    bottom: 4px;
+.category-photo--meals{
+    position: absolute;
+    z-index: 1;
+    width: 78%;
+    max-width: 300px;
+    height: 260px;
+    object-fit: contain;
+    transform: scale(1.28) rotate(-5deg);
+    transform-origin: bottom left;
+    filter: drop-shadow(5px 6px 0 rgba(3, 6, 22, .35));
+    pointer-events: none;
+
+    left: -30px;
+    bottom: 15px;
+}
+
+.category-photo--sikwate{
+    left: -70px;
+    bottom: -50px;
 }
 
 .category-photo--meals {
@@ -1234,11 +1249,11 @@ footer h4::before {
 }
 
 .category-photo--treats {
-    top: 48px;
-    right: -10px;
+    top: -30px;
+    right: -90px;
     width: 74%;
     max-width: 280px;
-    height: 180px;
+    height: 230px;
     transform: scale(1.28) rotate(5deg);
     transform-origin: top right;
 }
