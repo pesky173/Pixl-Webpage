@@ -1,340 +1,509 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PIXL Gaming Café | Wireframe</title>
-<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="icon" type="image/png" href="assets\Pixl-logo.jpg">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PIXL Gaming Café</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bungee&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="assets\Pixl-logo.jpg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
 
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="#top"><img src="assets\Pixl-logo.jpg" alt="logo">PIXL</a>
-    <nav>
-      <ul>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#reservation">Reservations</a></li>
-        <li><a href="#menu">Menu</a></li>
-        <li><a href="#visit">Visit</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main>
-
-<div class="hero wrap" id="top">
-  <div class="hero_details">
-    <span class="eyebrow"><span class="live-dot"></span> PLAYER 01 // PIXL ARENA</span>
-    <h1>Play hard. Game on. Sip slow.</h1>
-    <p class="lead">A gaming café built for great games, good food, and memorable hangouts. Enjoy consoles, a driving sim, pool, board games, and more.</p>
-    <div class="buttons">
-      <a class="btn btn-y" href="#services">Start playing</a>
-      <a class="btn btn-b" href="#menu">See the menu</a>
-    </div>
-  </div>
-  <div class="screen">
-    <div class="screen-top"><span><i class="fa-solid fa-gamepad"></i> PIXL SYSTEM</span><span class="screen-live"><span class="live-dot"></span> ONLINE</span></div>
-    <div class="ph"><img src="assets\Pixl-logo.jpg" alt="Logo"></div>
-    <div class="screen-progress"><span>PLAYER 01</span><span>READY TO PLAY</span></div>
-    <p class="status">PRESS START</p>
-    <p class="hero-tags">Xbox · PlayStation · Driving sim · Pool · Board games</p>
-  </div>
-</div>
-
-<section id="services" class="alt">
-  <div class="wrap">
-    <span class="section-kicker">CHOOSE YOUR PLAYER MODE</span>
-    <h2 class="sec-title">All services</h2>
-    <p class="lead">Grab a controller, a wheel, or a cue. Walk in alone or bring the squad.</p>
-    <div class="svc-list">
-      <a class="svc-card-link" href="#xbox-modal" aria-label="View Xbox details">
-        <article class="svc">
-          <div class="service-visual"><span class="visual-mode">CO-OP MODE</span><img class="service-icon" src="assets/services/xbox.svg" alt=""><span class="visual-corner">PIXL // 01</span></div>
-          <div class="svc-body"><h3>Xbox</h3><span class="svc-hint">VIEW DETAILS <i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
-        </article>
-      </a>
-      <a class="svc-card-link" href="#playstation-modal" aria-label="View PlayStation details">
-        <article class="svc bright">
-          <div class="service-visual"><span class="visual-mode">CONSOLE MODE</span><img class="service-icon" src="assets/services/playstation.png" alt=""><span class="visual-corner">PIXL // 02</span></div>
-          <div class="svc-body"><h3>PlayStation</h3><span class="svc-hint">VIEW DETAILS <i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
-        </article>
-      </a>
-      <a class="svc-card-link" href="#driving-modal" aria-label="View Driving sim details">
-        <article class="svc red">
-          <div class="service-visual"><span class="visual-mode">RACE MODE</span><img class="service-icon" src="assets/services/dirvingsim.png" alt=""><span class="visual-corner">PIXL // 03</span></div>
-          <div class="svc-body"><h3>Driving sim</h3><span class="svc-hint">VIEW DETAILS <i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
-        </article>
-      </a>
-      <a class="svc-card-link" href="#pool-modal" aria-label="View Pool details">
-        <article class="svc yellow">
-          <div class="service-visual"><span class="visual-mode">CHALLENGE MODE</span><img class="service-icon" src="assets/services/pool.png" alt=""><span class="visual-corner">PIXL // 04</span></div>
-          <div class="svc-body"><h3>Pool</h3><span class="svc-hint">VIEW DETAILS <i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
-        </article>
-      </a>
-      <a class="svc-card-link" href="#board-games-modal" aria-label="View Board games details">
-        <article class="svc yellow">
-          <div class="service-visual"><span class="visual-mode">PARTY MODE</span><img class="service-icon" src="assets/services/bordgame.png" alt=""><span class="visual-corner">PIXL // 05</span></div>
-          <div class="svc-body"><h3>Board games</h3><span class="svc-hint">VIEW DETAILS <i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
-        </article>
-      </a>
-      <a class="svc-card-link" href="#reservations-modal" aria-label="View Table Reservations details">
-        <article class="svc red">
-          <div class="service-visual"><span class="visual-mode">BOOK A TABLE</span><img class="service-icon" src="assets/services/reservations.svg" alt=""><span class="visual-corner">PIXL // 06</span></div>
-          <div class="svc-body"><h3>Table Reservations</h3><span class="svc-hint">VIEW DETAILS <i class="fa-solid fa-arrow-up-right-from-square"></i></span></div>
-        </article>
-      </a>
-    </div>
-  <div class="service-modal" id="xbox-modal">
-    <a class="modal-backdrop" href="#services" aria-label="Close Xbox details"></a>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="xbox-title">
-      <a class="modal-close" href="#services" aria-label="Close">&times;</a>
-      <span class="modal-kicker">PIXL // SERVICE DETAILS</span>
-      <div class="modal_content">
-        <div>
-          <div class="modal-icon"><img class="service-icon" src="assets/services/xbox.svg" alt=""></div>
-        </div>
-        <div>
-          <h3 id="xbox-title">Xbox</h3>
-          <p>Squad up on the latest Xbox titles. Grab a controller and jump in.</p>
-          <ul><li>Co-op and versus sessions</li><li>Great for groups and barkada nights</li><li>Ask staff about the current game lineup</li></ul>
-          <a class="modal-done" href="#services">GOT IT</a>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="service-modal" id="playstation-modal">
-    <a class="modal-backdrop" href="#services" aria-label="Close PlayStation details"></a>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="playstation-title">
-      <a class="modal-close" href="#services" aria-label="Close">&times;</a>
-      <span class="modal-kicker">PIXL // SERVICE DETAILS</span>
-      <div class="modal_content">
-        <div>
-          <div class="modal-icon"><img class="service-icon" src="assets/services/playstation.png" alt=""></div>
-        </div>
-        <div>
-          <h3 id="playstation-title">PlayStation</h3>
-          <p>Pick a title, press start, and play. Go solo or challenge your friends.</p>
-          <ul><li>Solo and multiplayer play</li><li>Good for a quick match or a long session</li><li>Ask staff about the current game lineup</li></ul>
-          <a class="modal-done" href="#services">GOT IT</a>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="service-modal" id="driving-modal">
-    <a class="modal-backdrop" href="#services" aria-label="Close Driving sim details"></a>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="driving-title">
-      <a class="modal-close" href="#services" aria-label="Close">&times;</a>
-      <span class="modal-kicker">PIXL // SERVICE DETAILS</span>
-      <div class="modal_content">
-        <div>
-          <div class="modal-icon"><img class="service-icon" src="assets/services/dirvingsim.png" alt=""></div>
-        </div>
-        <div>
-          <h3 id="driving-title">Driving sim</h3>
-          <p>Race with a full wheel and pedals for a more realistic drive.</p>
-          <ul><li>Full wheel and pedal setup</li><li>Beginner-friendly to experienced drivers</li><li>Great for a friendly race with friends</li></ul>
-          <a class="modal-done" href="#services">GOT IT</a>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="service-modal" id="pool-modal">
-    <a class="modal-backdrop" href="#services" aria-label="Close Pool details"></a>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="pool-title">
-      <a class="modal-close" href="#services" aria-label="Close">&times;</a>
-      <span class="modal-kicker">PIXL // SERVICE DETAILS</span>
-      <div class="modal_content">
-        <div>
-          <div class="modal-icon"><img class="service-icon" src="assets/services/pool.png" alt=""></div>
-        </div>
-        <div>
-          <h3 id="pool-title">Pool</h3>
-        <p>Rack up a quick game or stay for a longer match with friends.</p>
-        <ul><li>Quick games or longer matches</li><li>Good for groups and friendly rivalries</li><li>Pair it with a drink from the café</li></ul>
-        <a class="modal-done" href="#services">GOT IT</a>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="service-modal" id="board-games-modal">
-    <a class="modal-backdrop" href="#services" aria-label="Close Board games details"></a>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="board-games-title">
-      <a class="modal-close" href="#services" aria-label="Close">&times;</a>
-      <span class="modal-kicker">PIXL // SERVICE DETAILS</span>
-      <div class="modal_content"> 
-        <div>
-          <div class="modal-icon"><img class="service-icon" src="assets/services/bordgame.png" alt=""></div>
-        </div>
-        <div>
-          <h3 id="board-games-title">Board games</h3>
-        <p>Choose from a shelf of classic and newer board games.</p>
-        <ul><li>Classic and newer board games</li><li>Good for small groups and friends</li><li>Ask staff for a game suggestion</li></ul>
-        <a class="modal-done" href="#services">GOT IT</a>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="service-modal" id="reservations-modal">
-    <a class="modal-backdrop" href="#services" aria-label="Close Table Reservations details"></a>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="reservations-title">
-      <a class="modal-close" href="#services" aria-label="Close">&times;</a>
-      <span class="modal-kicker">PIXL // SERVICE DETAILS</span>
-      <div class="modal_content">
-        <div>
-          <div class="modal-icon"><img class="service-icon" src="assets/services/reservations.svg" alt=""></div>
-        </div>
-        <div> 
-      <h3 id="reservations-title">Table Reservations</h3>
-      <p>Planning to dine with friends or family? Reserve your table ahead of time and make your next Pixl visit even easier.</p>
-      <ul><li>Easy table reservations</li><li>Perfect for friends and family</li><li>Secure your spot ahead of time</li></ul>
-      <a class="modal-done" href="#services">GOT IT</a>
-        </div>
-      </div>
-    </div>
-  </div>
-  </div>
-</section>
-
-<section id="reservation">
-  <div class="band">
-    <div class="wrap band-inner">
-      <div>
-        <h2>Your table, your time.</h2>
-        <p>Planning a meal with friends or family? Reserve your table at Pixl and enjoy great food, good company, and a hassle-free dining experience. Your spot is just a reservation away!</p>
-      </div>
-      <ul class="checks">
-        <li>Easy table reservations</li>
-        <li>Perfect for friends and family</li>
-        <li>Secure your spot ahead of time</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="menu" class="menu-section">
-  <div class="wrap">
-    <span class="section-kicker">POWER UP YOUR SESSION</span>
-    <h2 class="sec-title">The menu</h2>
-    <p class="lead">Pick your fuel, choose your favorites, and get back to the game.</p>
-
-    <div class="menu-category menu-category--meals">
-      <article class="category-intro category-intro--meals">
-        <span class="category-index">01 // MAIN QUEST</span><span class="category-symbol" aria-hidden="true">✦</span>
-        <div class="category-intro-copy"><span class="poster-eyebrow">GOOD FOOD. BETTER SESSIONS.</span><h3>MEALS</h3><p>Take a break from the game and dig into something satisfying. From Filipino favorites to pasta picks, these meals are ready to power up your next session.</p></div>
-        <span class="category-stamp" aria-hidden="true">PIXL<br>FOOD<br>PICK</span>
-      </article>
-      <div class="category-items category-items--meals">
-        <article class="menu-item"><div class="menu-image-placeholder"><span>IMAGE SLOT // 01</span></div><div class="menu-item-info"><h4>Lechon Kawali</h4><span>MEAL // 01</span></div></article>
-        <article class="menu-item"><div class="menu-image-placeholder"><span>IMAGE SLOT // 02</span></div><div class="menu-item-info"><h4>Sisig with Egg</h4><span>MEAL // 02</span></div></article>
-        <article class="menu-item"><div class="menu-image-placeholder"><span>IMAGE SLOT // 03</span></div><div class="menu-item-info"><h4>Pancit Canton Guisado</h4><span>MEAL // 03</span></div></article>
-        <article class="menu-item"><div class="menu-image-placeholder"><span>IMAGE SLOT // 04</span></div><div class="menu-item-info"><h4>Kare-Kare</h4><span>MEAL // 04</span></div></article>
-        <article class="menu-item"><div class="menu-image-placeholder"><span>IMAGE SLOT // 05</span></div><div class="menu-item-info"><h4>Spaghetti</h4><span>MEAL // 05</span></div></article>
-        <article class="menu-item"><div class="menu-image-placeholder"><span>IMAGE SLOT // 06</span></div><div class="menu-item-info"><h4>Penne Pesto</h4><span>MEAL // 06</span></div></article>
-      </div>
-    </div>
-
-    <div class="menu-category menu-category--sikwate">
-      <article class="category-intro category-intro--sikwate">
-        <span class="category-index">02 // POWER UP</span><span class="category-symbol" aria-hidden="true">✧</span>
-        <div class="category-intro-copy"><span class="poster-eyebrow">A LOCAL CLASSIC, RE-CHARGED</span><h3>SIKWATE<br>SERIES</h3><p>Our signature tableya drinks bring rich cacao flavor to every cooldown. Find your favorite blend, from classic iced sikwate to creamy and coffee-kissed twists.</p></div>
-        <span class="category-stamp" aria-hidden="true">LOCAL<br>FUEL</span>
-      </article>
-      <div class="category-items category-items--drinks">
-        <article class="menu-item"><div class="menu-image-placeholder"><span>IMAGE SLOT // 07</span></div><div class="menu-item-info"><h4>Classic Iced Sikwate</h4><p>Traditional tableya blended into a rich, creamy iced chocolate drink.</p><strong>₱165</strong></div></article>
-        <article class="menu-item"><div class="menu-image-placeholder"><span>IMAGE SLOT // 08</span></div><div class="menu-item-info"><h4>Cacao Cloud</h4><p>Iced sikwate topped with torched marshmallow clouds and cocoa powder. + coffee ₱20.</p><strong>₱175</strong></div></article>
-        <article class="menu-item"><div class="menu-image-placeholder"><span>IMAGE SLOT // 09</span></div><div class="menu-item-info"><h4>Dirty Sikwate</h4><p>Bold tableya meets smooth coffee for the perfect bittersweet combo.</p><strong>₱185</strong></div></article>
-        <article class="menu-item"><div class="menu-image-placeholder"><span>IMAGE SLOT // 10</span></div><div class="menu-item-info"><h4>Salted Cream Sikwate</h4><p>Creamy iced sikwate topped with velvety salted cream foam.</p><strong>₱175</strong></div></article>
-      </div>
-    </div>
-
-    <div class="menu-category menu-category--treats">
-      <article class="category-intro category-intro--treats">
-        <span class="category-index">03 // BONUS ROUND</span><span class="category-symbol" aria-hidden="true">✦</span>
-        <div class="category-intro-copy"><span class="poster-eyebrow">TAKE A BREATHER</span><h3>CHILL<br>TREATS</h3><p>Need a little cooldown? Treat yourself to something sweet, creamy, and refreshing before jumping into your next round.</p></div>
-        <span class="category-stamp" aria-hidden="true">COOL<br>DOWN</span>
-      </article>
-      <div class="category-items category-items--treats">
-        <article class="menu-item"><div class="menu-image-placeholder"><span>IMAGE SLOT // 11</span></div><div class="menu-item-info"><h4>Mais con Yelo</h4><p>Cool, creamy, and perfect for the heat.</p><strong>₱99</strong></div></article>
-        <article class="menu-item"><div class="menu-image-placeholder"><span>IMAGE SLOT // 12</span></div><div class="menu-item-info"><h4>Ube Cloud Latte</h4><strong>₱145</strong></div></article>
-        <article class="menu-item"><div class="menu-image-placeholder"><span>IMAGE SLOT // 13</span></div><div class="menu-item-info"><h4>Pistachio Cloud Latte</h4><strong>₱145</strong></div></article>
-      </div>
-    </div>
-
-    <div class="menu-category menu-category--addons">
-      <article class="category-intro category-intro--addons">
-        <span class="category-index">04 // EXTRA LIFE</span><span class="category-symbol" aria-hidden="true">✧</span>
-        <div class="category-intro-copy"><span class="poster-eyebrow">MAKE IT YOURS</span><h3>ADD-ONS</h3><p>Customize your drink with an extra boost or a little something on top. Small upgrades can make your favorite order even better.</p></div>
-        <span class="category-stamp" aria-hidden="true">LEVEL<br>UP</span>
-      </article>
-      <div class="category-items category-items--addons">
-        <article class="menu-item addon-menu-item"><div class="menu-image-placeholder"><span>OPTION SLOT // 01</span></div><div class="menu-item-info"><h4>Extra Marshmallow</h4><strong>₱20</strong></div></article>
-        <article class="menu-item addon-menu-item"><div class="menu-image-placeholder"><span>OPTION SLOT // 02</span></div><div class="menu-item-info"><h4>Extra Salted Cream</h4><strong>₱25</strong></div></article>
-        <article class="menu-item addon-menu-item"><div class="menu-image-placeholder"><span>OPTION SLOT // 03</span></div><div class="menu-item-info"><h4>Coffee Shot</h4><strong>₱20</strong></div></article>
-        <article class="menu-item addon-menu-item"><div class="menu-image-placeholder"><span>OPTION SLOT // 04</span></div><div class="menu-item-info"><h4>Oat Milk</h4><strong>₱30</strong></div></article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="visit" class="alt">
-  <div class="wrap visit">
-    <div>
-      <span class="section-kicker">YOUR NEXT CHECKPOINT</span>
-      <h2 class="sec-title">Come in and play</h2>
-      <p class="lead">Chill, snack, and game with us.</p>
-      <dl>
-        <dt>Opening Hours</dt>
-        <dd>Tue–Sun, 10AM–10PM</dd>
-        <dt>Address</dt>
-        <dd>Lagura Building, Cudal-Magsaysay street, Malaybalay City, Malaybalay, Philippines, 8700</dd>
-        <dt>Contact</dt>
-        <dd>0965 330 6030</dd>
-      </dl>
-    </div>
-    <p class="tagline">Fuel your game. Feel the sikwate.</p>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <h4>PIXL Gaming Café</h4>
-        <p>Play. Interact. Experience. Lounge. A gaming café with consoles, a driving sim, pool, board games, and a café menu.</p>
-        <p style="margin-top:12px">Fuel your game. Feel the sikwate.</p>
-      </div>
-      <div>
-        <h4>Quick links</h4>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="#top"><img src="assets\Pixl-logo.jpg" alt="logo">PIXL</a>
+      <nav>
         <ul>
-          <li><a href="#services">All services</a></li>
+          <li><a href="#services">Services</a></li>
           <li><a href="#reservation">Reservations</a></li>
           <li><a href="#menu">Menu</a></li>
           <li><a href="#visit">Visit</a></li>
-          <li><a href="#top">Back to top</a></li>
         </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="hero wrap" id="top">
+      <div class="hero_details">
+        <span class="eyebrow"><span class="live-dot"></span> PLAYER 01 // PIXL ARENA</span>
+        <h1>Play hard. Game on. Sip slow.</h1>
+        <p class="lead">A gaming café built for great games, good food, and memorable hangouts. Enjoy consoles, a
+          driving sim, pool, board games, and more.</p>
+        <div class="buttons">
+          <a class="btn btn-y" href="#services">Start playing</a>
+          <a class="btn btn-b" href="#menu">See the menu</a>
+        </div>
       </div>
-      <div>
-        <h4>Let’s connect</h4>
-        <ul>
-          <li><a target="_blank" href="https://www.facebook.com/p/PIXL-Gaming-Caf%C3%A9-Malaybalay-City-61580982144228/">Facebook: PIXL Gaming Café - Malaybalay City</a></li>
-          <li><a href="#">E-mail: pixlgaminglounge@gmail.com</a></li>
-          <li><a href="#">Cell: 0965 330 6030</a></li>
-        </ul>
+      <div class="screen">
+        <div class="screen-top"><span><i class="fa-solid fa-gamepad"></i> PIXL SYSTEM</span><span
+            class="screen-live"><span class="live-dot"></span> ONLINE</span></div>
+        <div class="ph"><img src="assets\Pixl-logo.jpg" alt="Logo"></div>
+        <div class="screen-progress"><span>PLAYER 01</span><span>READY TO PLAY</span></div>
+        <p class="status">PRESS START</p>
+        <p class="hero-tags">Xbox · PlayStation · Driving sim · Pool · Board games</p>
       </div>
     </div>
-    <div class="foot-bottom">
-      <span>© PIXL Gaming Café. All rights reserved.</span>
-      <span>Hours and address: see Visit</span>
+
+    <section id="services" class="alt">
+      <div class="wrap">
+        <span class="section-kicker">CHOOSE YOUR PLAYER MODE</span>
+        <h2 class="sec-title">All services</h2>
+        <p class="lead">Grab a controller, a wheel, or a cue. Walk in alone or bring the squad.</p>
+        <div class="svc-list">
+          <a class="svc-card-link" href="#xbox-modal" aria-label="View Xbox details">
+            <article class="svc">
+              <div class="service-visual"><span class="visual-mode">CO-OP MODE</span><img class="service-icon"
+                  src="assets/services/xbox.svg" alt=""><span class="visual-corner">PIXL // 01</span></div>
+              <div class="svc-body">
+                <h3>Xbox</h3><span class="svc-hint">VIEW DETAILS <i
+                    class="fa-solid fa-arrow-up-right-from-square"></i></span>
+              </div>
+            </article>
+          </a>
+          <a class="svc-card-link" href="#playstation-modal" aria-label="View PlayStation details">
+            <article class="svc bright">
+              <div class="service-visual"><span class="visual-mode">CONSOLE MODE</span><img class="service-icon"
+                  src="assets/services/playstation.png" alt=""><span class="visual-corner">PIXL // 02</span></div>
+              <div class="svc-body">
+                <h3>PlayStation</h3><span class="svc-hint">VIEW DETAILS <i
+                    class="fa-solid fa-arrow-up-right-from-square"></i></span>
+              </div>
+            </article>
+          </a>
+          <a class="svc-card-link" href="#driving-modal" aria-label="View Driving sim details">
+            <article class="svc red">
+              <div class="service-visual"><span class="visual-mode">RACE MODE</span><img class="service-icon"
+                  src="assets/services/dirvingsim.png" alt=""><span class="visual-corner">PIXL // 03</span></div>
+              <div class="svc-body">
+                <h3>Driving sim</h3><span class="svc-hint">VIEW DETAILS <i
+                    class="fa-solid fa-arrow-up-right-from-square"></i></span>
+              </div>
+            </article>
+          </a>
+          <a class="svc-card-link" href="#pool-modal" aria-label="View Pool details">
+            <article class="svc yellow">
+              <div class="service-visual"><span class="visual-mode">CHALLENGE MODE</span><img class="service-icon"
+                  src="assets/services/pool.png" alt=""><span class="visual-corner">PIXL // 04</span></div>
+              <div class="svc-body">
+                <h3>Pool</h3><span class="svc-hint">VIEW DETAILS <i
+                    class="fa-solid fa-arrow-up-right-from-square"></i></span>
+              </div>
+            </article>
+          </a>
+          <a class="svc-card-link" href="#board-games-modal" aria-label="View Board games details">
+            <article class="svc yellow">
+              <div class="service-visual"><span class="visual-mode">PARTY MODE</span><img class="service-icon"
+                  src="assets/services/bordgame.png" alt=""><span class="visual-corner">PIXL // 05</span></div>
+              <div class="svc-body">
+                <h3>Board games</h3><span class="svc-hint">VIEW DETAILS <i
+                    class="fa-solid fa-arrow-up-right-from-square"></i></span>
+              </div>
+            </article>
+          </a>
+          <a class="svc-card-link" href="#reservations-modal" aria-label="View Table Reservations details">
+            <article class="svc red">
+              <div class="service-visual"><span class="visual-mode">BOOK A TABLE</span><img class="service-icon"
+                  src="assets/services/reservations.svg" alt=""><span class="visual-corner">PIXL // 06</span></div>
+              <div class="svc-body">
+                <h3>Table Reservations</h3><span class="svc-hint">VIEW DETAILS <i
+                    class="fa-solid fa-arrow-up-right-from-square"></i></span>
+              </div>
+            </article>
+          </a>
+        </div>
+        <div class="service-modal" id="xbox-modal">
+          <a class="modal-backdrop" href="#services" aria-label="Close Xbox details"></a>
+          <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="xbox-title">
+            <a class="modal-close" href="#services" aria-label="Close">&times;</a>
+            <span class="modal-kicker">PIXL // SERVICE DETAILS</span>
+            <div class="modal_content">
+              <div>
+                <div class="modal-icon"><img class="service-icon" src="assets/services/xbox.svg" alt=""></div>
+              </div>
+              <div>
+                <h3 id="xbox-title">Xbox</h3>
+                <p>Squad up on the latest Xbox titles. Grab a controller and jump in.</p>
+                <ul>
+                  <li>Co-op and versus sessions</li>
+                  <li>Great for groups and barkada nights</li>
+                  <li>Ask staff about the current game lineup</li>
+                </ul>
+                <a class="modal-done" href="#services">GOT IT</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="service-modal" id="playstation-modal">
+          <a class="modal-backdrop" href="#services" aria-label="Close PlayStation details"></a>
+          <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="playstation-title">
+            <a class="modal-close" href="#services" aria-label="Close">&times;</a>
+            <span class="modal-kicker">PIXL // SERVICE DETAILS</span>
+            <div class="modal_content">
+              <div>
+                <div class="modal-icon"><img class="service-icon" src="assets/services/playstation.png" alt=""></div>
+              </div>
+              <div>
+                <h3 id="playstation-title">PlayStation</h3>
+                <p>Pick a title, press start, and play. Go solo or challenge your friends.</p>
+                <ul>
+                  <li>Solo and multiplayer play</li>
+                  <li>Good for a quick match or a long session</li>
+                  <li>Ask staff about the current game lineup</li>
+                </ul>
+                <a class="modal-done" href="#services">GOT IT</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="service-modal" id="driving-modal">
+          <a class="modal-backdrop" href="#services" aria-label="Close Driving sim details"></a>
+          <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="driving-title">
+            <a class="modal-close" href="#services" aria-label="Close">&times;</a>
+            <span class="modal-kicker">PIXL // SERVICE DETAILS</span>
+            <div class="modal_content">
+              <div>
+                <div class="modal-icon"><img class="service-icon" src="assets/services/dirvingsim.png" alt=""></div>
+              </div>
+              <div>
+                <h3 id="driving-title">Driving sim</h3>
+                <p>Race with a full wheel and pedals for a more realistic drive.</p>
+                <ul>
+                  <li>Full wheel and pedal setup</li>
+                  <li>Beginner-friendly to experienced drivers</li>
+                  <li>Great for a friendly race with friends</li>
+                </ul>
+                <a class="modal-done" href="#services">GOT IT</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="service-modal" id="pool-modal">
+          <a class="modal-backdrop" href="#services" aria-label="Close Pool details"></a>
+          <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="pool-title">
+            <a class="modal-close" href="#services" aria-label="Close">&times;</a>
+            <span class="modal-kicker">PIXL // SERVICE DETAILS</span>
+            <div class="modal_content">
+              <div>
+                <div class="modal-icon"><img class="service-icon" src="assets/services/pool.png" alt=""></div>
+              </div>
+              <div>
+                <h3 id="pool-title">Pool</h3>
+                <p>Rack up a quick game or stay for a longer match with friends.</p>
+                <ul>
+                  <li>Quick games or longer matches</li>
+                  <li>Good for groups and friendly rivalries</li>
+                  <li>Pair it with a drink from the café</li>
+                </ul>
+                <a class="modal-done" href="#services">GOT IT</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="service-modal" id="board-games-modal">
+          <a class="modal-backdrop" href="#services" aria-label="Close Board games details"></a>
+          <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="board-games-title">
+            <a class="modal-close" href="#services" aria-label="Close">&times;</a>
+            <span class="modal-kicker">PIXL // SERVICE DETAILS</span>
+            <div class="modal_content">
+              <div>
+                <div class="modal-icon"><img class="service-icon" src="assets/services/bordgame.png" alt=""></div>
+              </div>
+              <div>
+                <h3 id="board-games-title">Board games</h3>
+                <p>Choose from a shelf of classic and newer board games.</p>
+                <ul>
+                  <li>Classic and newer board games</li>
+                  <li>Good for small groups and friends</li>
+                  <li>Ask staff for a game suggestion</li>
+                </ul>
+                <a class="modal-done" href="#services">GOT IT</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="service-modal" id="reservations-modal">
+          <a class="modal-backdrop" href="#services" aria-label="Close Table Reservations details"></a>
+          <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="reservations-title">
+            <a class="modal-close" href="#services" aria-label="Close">&times;</a>
+            <span class="modal-kicker">PIXL // SERVICE DETAILS</span>
+            <div class="modal_content">
+              <div>
+                <div class="modal-icon"><img class="service-icon" src="assets/services/reservations.svg" alt=""></div>
+              </div>
+              <div>
+                <h3 id="reservations-title">Table Reservations</h3>
+                <p>Planning to dine with friends or family? Reserve your table ahead of time and make your next Pixl
+                  visit even easier.</p>
+                <ul>
+                  <li>Easy table reservations</li>
+                  <li>Perfect for friends and family</li>
+                  <li>Secure your spot ahead of time</li>
+                </ul>
+                <a class="modal-done" href="#services">GOT IT</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reservation">
+      <div class="band">
+        <div class="wrap band-inner">
+          <div>
+            <h2>Your table, your time.</h2>
+            <p>Planning a meal with friends or family? Reserve your table at Pixl and enjoy great food, good company,
+              and a hassle-free dining experience. Your spot is just a reservation away!</p>
+          </div>
+          <ul class="checks">
+            <li>Easy table reservations</li>
+            <li>Perfect for friends and family</li>
+            <li>Secure your spot ahead of time</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+      <div class="wrap">
+        <span class="section-kicker">POWER UP YOUR SESSION</span>
+        <h2 class="sec-title">The menu</h2>
+        <p class="lead">Pick your fuel, choose your favorites, and get back to the game.</p>
+
+        <div class="menu-category menu-category--meals">
+          <article class="category-intro category-intro--meals">
+            <span class="category-index">01 // MAIN QUEST</span>
+            <div class="category-intro-copy"><span class="poster-eyebrow">GOOD FOOD. BETTER SESSIONS.</span>
+              <h3>MEALS</h3>
+              <p>Take a break from the game and dig into something satisfying. From Filipino favorites to pasta picks,
+                these meals are ready to power up your next session.</p>
+            </div>
+            <span class="category-stamp" aria-hidden="true">PIXL<br>FOOD<br>PICK</span>
+          </article>
+          <div class="category-items category-items--meals">
+            <article class="menu-item">
+              <div class="menu-image-placeholder"><span>IMAGE SLOT // 01</span></div>
+              <div class="menu-item-info">
+                <h4>Lechon Kawali</h4><span>MEAL // 01</span>
+              </div>
+            </article>
+            <article class="menu-item">
+              <div class="menu-image-placeholder"><span>IMAGE SLOT // 02</span></div>
+              <div class="menu-item-info">
+                <h4>Sisig with Egg</h4><span>MEAL // 02</span>
+              </div>
+            </article>
+            <article class="menu-item">
+              <div class="menu-image-placeholder"><span>IMAGE SLOT // 03</span></div>
+              <div class="menu-item-info">
+                <h4>Pancit Canton Guisado</h4><span>MEAL // 03</span>
+              </div>
+            </article>
+            <article class="menu-item">
+              <div class="menu-image-placeholder"><span>IMAGE SLOT // 04</span></div>
+              <div class="menu-item-info">
+                <h4>Kare-Kare</h4><span>MEAL // 04</span>
+              </div>
+            </article>
+            <article class="menu-item">
+              <div class="menu-image-placeholder"><span>IMAGE SLOT // 05</span></div>
+              <div class="menu-item-info">
+                <h4>Spaghetti</h4><span>MEAL // 05</span>
+              </div>
+            </article>
+            <article class="menu-item">
+              <div class="menu-image-placeholder"><span>IMAGE SLOT // 06</span></div>
+              <div class="menu-item-info">
+                <h4>Penne Pesto</h4><span>MEAL // 06</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-category menu-category--sikwate">
+          <article class="category-intro category-intro--sikwate">
+            <span class="category-index">02 // POWER UP</span><span class="category-symbol" aria-hidden="true">✧</span>
+            <div class="category-intro-copy"><span class="poster-eyebrow">A LOCAL CLASSIC, RE-CHARGED</span>
+              <h3>SIKWATE<br>SERIES</h3>
+              <p>Our signature tableya drinks bring rich cacao flavor to every cooldown. Find your favorite blend, from
+                classic iced sikwate to creamy and coffee-kissed twists.</p>
+            </div>
+            <span class="category-stamp" aria-hidden="true">LOCAL<br>FUEL</span>
+          </article>
+          <div class="category-items category-items--drinks">
+            <article class="menu-item">
+              <div class="menu-image-placeholder"><span>IMAGE SLOT // 07</span></div>
+              <div class="menu-item-info">
+                <h4>Classic Iced Sikwate</h4>
+               <strong>₱165</strong>
+              </div>
+            </article>
+            <article class="menu-item">
+              <div class="menu-image-placeholder"><span>IMAGE SLOT // 08</span></div>
+              <div class="menu-item-info">
+                <h4>Cacao Cloud</h4>
+                <strong>₱175</strong>
+              </div>
+            </article>
+            <article class="menu-item">
+              <div class="menu-image-placeholder"><span>IMAGE SLOT // 09</span></div>
+              <div class="menu-item-info">
+                <h4>Dirty Sikwate</h4>
+                <strong>₱185</strong>
+              </div>
+            </article>
+            <article class="menu-item">
+              <div class="menu-image-placeholder"><span>IMAGE SLOT // 10</span></div>
+              <div class="menu-item-info">
+                <h4>Salted Cream Sikwate</h4>
+                <strong>₱175</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-category menu-category--treats">
+          <article class="category-intro category-intro--treats">
+            <span class="category-index">03 // BONUS ROUND</span><span class="category-symbol"
+              aria-hidden="true">✦</span>
+            <div class="category-intro-copy"><span class="poster-eyebrow">TAKE A BREATHER</span>
+              <h3>CHILL<br>TREATS</h3>
+              <p>Need a little cooldown? Treat yourself to something sweet, creamy, and refreshing before jumping into
+                your next round.</p>
+            </div>
+            <span class="category-stamp" aria-hidden="true">COOL<br>DOWN</span>
+          </article>
+          <div class="category-items category-items--treats">
+            <article class="menu-item">
+              <div class="menu-image-placeholder"><span>IMAGE SLOT // 11</span></div>
+              <div class="menu-item-info">
+                <h4>Mais con Yelo</h4>
+                <strong>₱99</strong>
+              </div>
+            </article>
+            <article class="menu-item">
+              <div class="menu-image-placeholder"><span>IMAGE SLOT // 12</span></div>
+              <div class="menu-item-info">
+                <h4>Ube Cloud Latte</h4><strong>₱145</strong>
+              </div>
+            </article>
+            <article class="menu-item">
+              <div class="menu-image-placeholder"><span>IMAGE SLOT // 13</span></div>
+              <div class="menu-item-info">
+                <h4>Pistachio Cloud Latte</h4><strong>₱145</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-category menu-category--addons">
+          <article class="category-intro category-intro--addons">
+            <span class="category-index">04 // EXTRA LIFE</span><span class="category-symbol"
+              aria-hidden="true">✧</span>
+            <div class="category-intro-copy"><span class="poster-eyebrow">MAKE IT YOURS</span>
+              <h3>ADD-ONS</h3>
+              <p>Customize your drink with an extra boost or a little something on top. Small upgrades can make your
+                favorite order even better.</p>
+            </div>
+            <span class="category-stamp" aria-hidden="true">LEVEL<br>UP</span>
+          </article>
+          <div class="category-items category-items--addons">
+            <article class="menu-item addon-menu-item">
+              <div class="menu-image-placeholder"><span>OPTION SLOT // 01</span></div>
+              <div class="menu-item-info">
+                <h4>Extra Marshmallow</h4><strong>₱20</strong>
+              </div>
+            </article>
+            <article class="menu-item addon-menu-item">
+              <div class="menu-image-placeholder"><span>OPTION SLOT // 02</span></div>
+              <div class="menu-item-info">
+                <h4>Extra Salted Cream</h4><strong>₱25</strong>
+              </div>
+            </article>
+            <article class="menu-item addon-menu-item">
+              <div class="menu-image-placeholder"><span>OPTION SLOT // 03</span></div>
+              <div class="menu-item-info">
+                <h4>Coffee Shot</h4><strong>₱20</strong>
+              </div>
+            </article>
+            <article class="menu-item addon-menu-item">
+              <div class="menu-image-placeholder"><span>OPTION SLOT // 04</span></div>
+              <div class="menu-item-info">
+                <h4>Oat Milk</h4><strong>₱30</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="alt">
+      <div class="wrap visit">
+        <div>
+          <span class="section-kicker">YOUR NEXT CHECKPOINT</span>
+          <h2 class="sec-title">Come in and play</h2>
+          <p class="lead">Chill, snack, and game with us.</p>
+          <dl>
+            <dt>Opening Hours</dt>
+            <dd>Tue–Sun, 10AM–10PM</dd>
+            <dt>Address</dt>
+            <dd><a href="#">Lagura Building, Cudal-Magsaysay street, Malaybalay City, Malaybalay, Philippines, 8700</a>
+            </dd>
+            <dt>Contact</dt>
+            <dd>0965 330 6030</dd>
+          </dl>
+        </div>
+        <p class="tagline">Fuel your game. Feel the sikwate.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <h4>PIXL Gaming Café</h4>
+          <p>Play. Interact. Experience. Lounge. A gaming café with consoles, a driving sim, pool, board games, and a
+            café menu.</p>
+          <p style="margin-top:12px">Fuel your game. Feel the sikwate.</p>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="#services">All services</a></li>
+            <li><a href="#reservation">Reservations</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#visit">Visit</a></li>
+            <li><a href="#top">Back to top</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Let’s connect</h4>
+          <ul>
+            <li><a target="_blank"
+                href="https://www.facebook.com/p/PIXL-Gaming-Caf%C3%A9-Malaybalay-City-61580982144228/">Facebook: PIXL
+                Gaming Café - Malaybalay City</a></li>
+            <li><a href="#">E-mail: pixlgaminglounge@gmail.com</a></li>
+            <li><a href="#">Cell: 0965 330 6030</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© PIXL Gaming Café. All rights reserved.</span>
+        <span>Hours and address: see Visit</span>
+      </div>
     </div>
-  </div>
-</footer>
+  </footer>
 
 </body>
+
 </html>
