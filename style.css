@@ -1871,12 +1871,12 @@ footer a:hover {
         left: -30px;
         bottom: 15px;
         height: 200px;
-        transform: translateY(44px) scale(1.2) rotate(-5deg);
+        transform: translateY(75px) scale(1.2) rotate(-5deg);
     }
 
     .category-photo--sikwate {
         left: -70px;
-        bottom: -50px;
+        bottom: -75px;
         height: 155px;
     }
 
