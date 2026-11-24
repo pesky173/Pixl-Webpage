@@ -49,6 +49,10 @@ a {
 section.alt {
     background: #131A44;
 }
+.alt a{
+    color: white;
+    text-decoration: none;
+}
 
 .top {
     position: sticky;
@@ -1312,6 +1316,10 @@ footer h4::before {
 .logo:hover img {
     border-color: #4D8DFF;
     box-shadow: 0 0 10px rgba(77, 141, 255, .55), 0 0 22px rgba(43, 107, 255, .35);
+}
+
+.alt a:hover{
+    color: #FFC928;
 }
 
 .top .logo:hover {
