@@ -1224,13 +1224,13 @@ footer h4::before {
 
 .category-photo--meals,
 .category-photo--sikwate {
-    left: 8px;
-    bottom: 8px;
+    left: 26px;
+    bottom: 24px;
 }
 
 .category-photo--treats {
-    top: 8px;
-    right: 8px;
+    top: 48px;
+    right: 24px;
     width: 74%;
     max-width: 280px;
     height: 180px;
@@ -1847,13 +1847,13 @@ footer a:hover {
 
     .category-photo--meals,
     .category-photo--sikwate {
-        left: 6px;
-        bottom: 6px;
+        left: 18px;
+        bottom: 18px;
     }
 
     .category-photo--treats {
-        top: 6px;
-        right: 6px;
+        top: 42px;
+        right: 18px;
         width: 72%;
         height: 145px;
     }
