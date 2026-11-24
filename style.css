@@ -1230,7 +1230,7 @@ footer h4::before {
 }
 
 .category-photo--meals {
-    left: 28px;
+    left: 0;
     transform: translateY(60px) scale(1.28) rotate(-5deg);
 }
 
@@ -1860,7 +1860,7 @@ footer a:hover {
     }
 
     .category-photo--meals {
-        left: 20px;
+        left: 0;
         transform: translateY(44px) scale(1.2) rotate(-5deg);
     }
 
