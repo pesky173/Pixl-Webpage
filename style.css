@@ -1225,12 +1225,11 @@ footer h4::before {
 
 .category-photo--meals,
 .category-photo--sikwate {
-    left: 1px;
+    left: -25px;
     bottom: 4px;
 }
 
 .category-photo--meals {
-    left: -18px;
     transform: translateY(60px) scale(1.28) rotate(-5deg);
 }
 
@@ -1855,12 +1854,11 @@ footer a:hover {
 
     .category-photo--meals,
     .category-photo--sikwate {
-        left: 18px;
+        left: -25px;
         bottom: 18px;
     }
 
     .category-photo--meals {
-        left: -12px;
         transform: translateY(44px) scale(1.2) rotate(-5deg);
     }
 
