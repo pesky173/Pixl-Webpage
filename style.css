@@ -1867,17 +1867,14 @@ footer a:hover {
         transform: scale(1.2) rotate(-5deg);
     }
 
-    .category-photo--meals {
-        left: -30px;
-        bottom: 15px;
-        height: 200px;
-        transform: translateY(44px) scale(1.2) rotate(-5deg);
+    .category-photo--meals,
+    .category-photo--sikwate {
+        left: -25px;
+        bottom: 18px;
     }
 
-    .category-photo--sikwate {
-        left: -70px;
-        bottom: -50px;
-        height: 155px;
+    .category-photo--meals {
+        transform: translateY(44px) scale(1.2) rotate(-5deg);
     }
 
     .category-photo--treats {
