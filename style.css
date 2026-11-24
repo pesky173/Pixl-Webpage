@@ -1229,6 +1229,10 @@ footer h4::before {
     bottom: 4px;
 }
 
+.category-photo--meals {
+    transform: translateY(22px) scale(1.28) rotate(-5deg);
+}
+
 .category-photo--treats {
     top: 48px;
     right: -10px;
@@ -1852,6 +1856,10 @@ footer a:hover {
     .category-photo--sikwate {
         left: 18px;
         bottom: 18px;
+    }
+
+    .category-photo--meals {
+        transform: translateY(14px) scale(1.2) rotate(-5deg);
     }
 
     .category-photo--treats {
