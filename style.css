@@ -330,9 +330,14 @@ section.alt {
     gap: 16px;
 }
 
+.separator{
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
 .separator img{
-    width: 75%;
-    height: 120px;
+    width: 80%;
+    height: 30px;
     object-fit: fill;
     margin: 0 auto;
     display: block;
@@ -956,8 +961,7 @@ footer h4::before {
 
 .menu-image-placeholder {
     display: grid;
-    place-items: center;
-    min-height: 148px;
+    height: 188px;
     padding: 12px;
     border-bottom: 1px dashed rgba(77, 141, 255, .65);
     background:
@@ -966,9 +970,14 @@ footer h4::before {
         #1B2350;
     background-size: 22px 22px;
     color: #FFC928;
-    font-family: "Press Start 2P", monospace;
-    font-size: 7px;
-    text-align: center;
+    overflow: hidden;
+}
+
+.menu-image-placeholder img{
+    display: block;
+    width: 45%;
+    height: 70%;
+    object-fit: contain;
 }
 
 .menu-item-info {
@@ -1867,33 +1876,30 @@ footer a:hover {
         transform: scale(1.2) rotate(-5deg);
     }
 
- HEAD
     .category-photo--meals,
     .category-photo--sikwate {
         left: -25px;
         bottom: 18px;
     }
 
-    .category-photo--meals {
-        transform: translateY(44px) scale(1.2) rotate(-5deg);
 
     .category-photo--meals {
-        left: -30px;
-        bottom: 15px;
-        height: 200px;
+        left: -65px;
+        bottom: 35px;
+        height: 150px;
         transform: translateY(75px) scale(1.2) rotate(-5deg);
     }
 
     .category-photo--sikwate {
         left: -70px;
-        bottom: -75px;
+        bottom: -40px;
         height: 155px;
 
     }
 
     .category-photo--treats {
-        top: 42px;
-        right: 8px;
+        top: 12px;
+        right: -40px;
         width: 72%;
         height: 145px;
         transform: scale(1.2) rotate(5deg);
@@ -1964,5 +1970,4 @@ footer a:hover {
     .category-items .menu-item {
         transition: none;
     }
-}
 }
