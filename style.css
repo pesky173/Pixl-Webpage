@@ -1516,11 +1516,6 @@ footer a:hover {
     overflow: hidden;
     border-radius: 4px;
     box-shadow: 0 0 0 4px #0A0E2A, 10px 10px 0 #FFC928, 0 0 38px rgba(43, 107, 255, .2);
-    animation: screen-float 5s ease-in-out infinite;
-}
-
-.screen .ph img {
-    animation: logo-breathe 4s ease-in-out infinite;
 }
 
 .btn::after {
@@ -1592,18 +1587,6 @@ footer a:hover {
     }
 }
 
-@keyframes screen-float {
-
-    0%,
-    100% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(-9px);
-    }
-}
-
 @keyframes hero-pulse {
     from {
         opacity: .55;
@@ -1635,18 +1618,6 @@ footer a:hover {
     to {
         opacity: 1;
         transform: translateY(0);
-    }
-}
-
-@keyframes logo-breathe {
-
-    0%,
-    100% {
-        transform: scale(1);
-    }
-
-    50% {
-        transform: scale(1.035);
     }
 }
 
