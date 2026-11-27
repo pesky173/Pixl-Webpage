@@ -49,6 +49,19 @@ a {
 section.alt {
     background: #131A44;
 }
+
+.visit-alt{
+        background-image: url("assets/visit-band-background.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+}
+
+.visit-alt a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
 .alt a{
     color: white;
     text-decoration: none;
@@ -415,8 +428,7 @@ section.alt {
 }
 
 footer {
-    background: #0A0E2A;
-    border-top: 2px solid #2B6BFF;
+    background: #581e8573;
     padding: 48px 0 24px;
     color: #AEB8E6;
     font-size: 14px;
@@ -980,6 +992,28 @@ footer h4::before {
     object-fit: contain;
 }
 
+.meal-image-placeholder {
+    display: grid;
+    height: 188px;
+    padding: 12px;
+    border-bottom: 1px dashed rgba(77, 141, 255, .65);
+    background:
+        linear-gradient(135deg, transparent 49.5%, rgba(77, 141, 255, .12) 50%, transparent 50.5%),
+        linear-gradient(45deg, transparent 49.5%, rgba(77, 141, 255, .12) 50%, transparent 50.5%),
+        #1B2350;
+    background-size: 22px 22px;
+    color: #FFC928;
+    overflow: hidden;
+}
+
+.meal-image-placeholder img{
+    display: block;
+    width: 60%;
+    height: 85%;
+    object-fit: fill;
+    margin: 0 auto;
+}
+
 .menu-item-info {
     position: relative;
     padding: 14px;
@@ -1264,7 +1298,6 @@ footer h4::before {
     transform-origin: bottom left;
     filter: drop-shadow(5px 6px 0 rgba(3, 6, 22, .35));
     pointer-events: none;
-
     left: -30px;
     bottom: 15px;
 }
@@ -1433,6 +1466,10 @@ footer h4::before {
 }
 
 .alt a:hover{
+    color: #FFC928;
+}
+
+.visit-alt a:hover{
     color: #FFC928;
 }
 
@@ -1966,9 +2003,6 @@ footer a:hover {
 
 
 /* HERO DECORATIVE ASSETS */
-.hero {
-    overflow: hidden;
-}
 
 .hero-separator-asset,
 .hero-l-border-asset {
@@ -1982,7 +2016,7 @@ footer a:hover {
 
 .hero-separator-asset {
     width: clamp(300px, 38vw, 460px);
-    left: -190px;
+    left: -25%;
     top: 50%;
     transform: translateY(-50%) rotate(90deg);
     transform-origin: center;
@@ -1991,7 +2025,7 @@ footer a:hover {
 .hero-l-border-asset {
     width: clamp(340px, 42vw, 520px);
     top: 4%;
-    right: -1%;
+    right: -10%;
 }
 
 .hero_details,
