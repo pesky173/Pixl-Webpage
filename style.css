@@ -331,17 +331,15 @@ section.alt {
     gap: 16px;
 }
 
-.separator{
+.separator {
     margin-top: 10px;
     margin-bottom: 30px;
 }
 
-.separator img{
-    width: 100%;
-    height: 30px;
-    object-fit: fill;
-    margin: 0 auto;
+.separator img {
     display: block;
+    width: 100%;
+    height: auto;
 }
 
 .item {
