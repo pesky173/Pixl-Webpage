@@ -337,7 +337,7 @@ section.alt {
 }
 
 .separator img{
-    width: 80%;
+    width: 100%;
     height: 30px;
     object-fit: fill;
     margin: 0 auto;
