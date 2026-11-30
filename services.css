@@ -1,8 +1,0 @@
-/* Standalone Services page.
-   Reuses the original PIXL stylesheet so the section stays visually identical. */
-@import url("style.css");
-
-/* Keep this page focused on the Services section only. */
-#services {
-  min-height: calc(100vh - 86px);
-}
