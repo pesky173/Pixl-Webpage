@@ -46,11 +46,14 @@ section.alt {
     background: #131A44;
 }
 
-.visit-alt{
-        background-image: url("assets/visit-band-background.png");
-        background-size: cover;
-        background-repeat: no-repeat;
-        width: 100%;
+.visit-alt {
+    background-color: #131A44;
+    background-image: url("assets/visit-band-background.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    width: 100%;
 }
 
 .visit-alt a{
@@ -1713,9 +1716,10 @@ footer a:hover {
 
 /* TABLET */
 @media (max-width: 820px) {
-    .visit-alt{
-        background-position: center;
+    .visit-alt {
+        background-position: center center;
         background-size: cover;
+        background-attachment: scroll;
     }
 
     .top .wrap {
