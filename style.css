@@ -43,7 +43,13 @@ a {
 }
 
 section.alt {
-    background: #131A44;
+    background-color: #131A44;
+    background-image: url("assets/section-background.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    width: 100%;
 }
 
 .visit-alt {
@@ -316,17 +322,6 @@ section.alt {
     border-bottom: 0;
 }
 
-.to-menu-button a{
-    text-decoration: none;
-    color: #0A0E2A;
-    padding: 14px 22px;
-    border: 3px solid #0A0E2A;
-    background-color:#FFC928;
-    box-shadow: 4px 4px 0 #FF3D57;
-    width: 200px;
-    font-family: "Bungee", sans-serif;
-    font-size: 16px;
-}
 .menu-group {
     margin-bottom: 40px;
 }
