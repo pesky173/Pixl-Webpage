@@ -2201,16 +2201,22 @@ footer a:hover {
     }
 }
 
-/* SCROLL REVEAL — supported browsers only */
+/* SCROLL REVEAL — starts when each section item enters the viewport */
 @supports (animation-timeline: view()) {
+    #services .section-kicker,
+    #services .sec-title,
+    #services > .wrap > .lead,
     .svc-card-link,
     .band-inner > div,
     .checks,
+    .menu-heading-wrap,
     .category-intro,
-    .category-items .menu-item {
+    .category-items .menu-item,
+    #visit .visit > div,
+    #visit .tagline {
         animation: pixl-scroll-reveal linear both;
         animation-timeline: view();
-        animation-range: entry 0% entry 75%;
+        animation-range: entry 0% entry 55%;
     }
 }
 
@@ -2228,11 +2234,17 @@ footer a:hover {
 
 /* Keep everything visible for users who prefer reduced motion */
 @media (prefers-reduced-motion: reduce) {
+    #services .section-kicker,
+    #services .sec-title,
+    #services > .wrap > .lead,
     .svc-card-link,
     .band-inner > div,
     .checks,
+    .menu-heading-wrap,
     .category-intro,
-    .category-items .menu-item {
+    .category-items .menu-item,
+    #visit .visit > div,
+    #visit .tagline {
         animation: none;
         opacity: 1;
         transform: none;
